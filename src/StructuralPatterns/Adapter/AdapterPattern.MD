@@ -1,0 +1,2 @@
+Adapter design: Design pattern that allows to incompatible interfaces to work with each other.
+It acts as a bridge between the interface the client inputs and the actual interface of an existing class.

@@ -1,0 +1,2 @@
+It's a SDP that decouples an abstraction from its implementation so that they can very independently
+Whenever there is an explosion of classes, we switch to BRIDGE pattern, keeping classes to minimal quantity, and keeping the system scalable by using abstraction and loosely coupled

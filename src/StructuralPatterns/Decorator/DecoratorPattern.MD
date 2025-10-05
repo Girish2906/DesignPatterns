@@ -1,0 +1,1 @@
+The decorator pattern is a SDP that allows behavior to be added to individual objects, dynamically at runtime, without affecting the behavior of other objects from the same class
