@@ -27,8 +27,24 @@ class JudgeAnalytics2{
     }
 }
 
+class LazySingleton{
+    private static volatile LazySingleton lazySingleton ;
+    private LazySingleton(){}
+    static public LazySingleton getInstance(){
+        if(lazySingleton == null){
+            synchronized (LazySingleton.class){
+                if(lazySingleton == null){
+                    lazySingleton = new LazySingleton() ;
+                }
+            }
+        }
+        return lazySingleton ;
+    }
+}
+
 public class Singleton {
     public static void main(String [] args){
+        LazySingleton obj = LazySingleton.getInstance() ;
         JudgeAnalytics judgeAnalytics1 = JudgeAnalytics.getInstance() ;
         JudgeAnalytics judgeAnalytics2 = JudgeAnalytics.getInstance() ;
         System.out.println(judgeAnalytics2);
